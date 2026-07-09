@@ -12,19 +12,34 @@ This project is a solution to the Datahut Science Assignment. The objective was 
 
 ## Project Structure
 
-The project contains the following files:
+The repository is organized into separate folders for each problem.
 
-- `scraper.py` 
-- `clean.ipynb`
-- `clean.py` 
-- `analysis.ipynb` 
-- `products_raw.csv` 
-- `products_clean.csv` 
-- `pricing_outliers.csv` 
-- `discount_distribution.png` 
-- `subbrand_discount_analysis.png`
-- `mrp_vs_discount.png` 
-- `README.md` 
+```text
+Datahut-Science-Assignment/
+│
+├── README.md
+│
+├── Problem 1/
+│   ├── scraper.py
+│   └── products_raw.csv
+│
+├── Problem 2/
+│   ├── clean.py
+│   ├── clean.ipynb
+│   ├── products_raw.csv
+│   └── products_clean.csv
+│
+├── Problem 3/
+│   ├── analysis.ipynb
+│   ├── products_clean.csv
+│   ├── pricing_outliers.csv
+│   ├── discount_distribution.png
+│   ├── subbrand_discount_analysis.png
+│   └── mrp_vs_discount.png
+│   
+│
+└── .gitignore
+```
 
 ---
 
